@@ -1,6 +1,6 @@
 # Lumen
 
-A SwiftUI design system for iOS 26+ and macOS 26+ built on Apple's Liquid Glass: one accent, capsule controls, concentric corners, SF Pro text styles, and opaque content under floating glass navigation.
+A design system for SwiftUI (iOS 26+ and macOS 26+) and the web, built on Apple's Liquid Glass: one accent, capsule controls, concentric corners, SF Pro text styles, and opaque content under floating glass navigation.
 
 > **AI coding agents:** to add Lumen to a project or build UI with it, follow [`plugins/lumen/skills/lumen/SKILL.md`](plugins/lumen/skills/lumen/SKILL.md). It covers adding the package (SwiftPM, XcodeGen, Tuist or a plain `.xcodeproj`), wiring the theme, the full API and the design rules.
 
@@ -34,6 +34,10 @@ struct MyApp: App {
 ```
 
 Set the project's `AccentColor` asset to `accent` (Light `#3A6EA5`, Dark `#2F6AAE`) so widgets and system UI outside SwiftUI match.
+
+## Web apps
+
+Lumen also ships for the web in [`web/`](web): the same tokens as CSS custom properties, a Liquid Glass-style stylesheet, and accessible React components (Button, List, Toggle, SegmentedControl, SearchField, TabBar, Sidebar, Sheet, …). Light and Dark follow the OS. See [web/README.md](web/README.md).
 
 ## Use it with Claude Code
 
@@ -78,7 +82,8 @@ Everything else comes from SwiftUI itself, used the Lumen way: `.buttonStyle(.gl
 `Design/tokens.json` is the source. After editing it, regenerate the Swift and commit both:
 
 ```bash
-python3 Scripts/generate_tokens.py
+python3 Scripts/generate_tokens.py        # Swift
+python3 Scripts/generate_web_tokens.py    # web/src/tokens.css
 ```
 
 ## License

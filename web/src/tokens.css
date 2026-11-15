@@ -1,0 +1,151 @@
+/* Lumen — generated from Design/tokens.json by Scripts/generate_web_tokens.py. Do not edit by hand. */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f5f7;
+  --bg-grouped: #ececf0;
+  --bg-window: #efeff2;
+  --surface: #fbfbfc;
+  --surface-raised: #f0f0f3;
+  --fill: rgba(120, 120, 128, 0.2);
+  --fill-secondary: rgba(120, 120, 128, 0.16);
+  --fill-tertiary: rgba(118, 118, 128, 0.12);
+  --label: #000000;
+  --label-secondary: #636368;
+  --label-tertiary: #aeaeb2;
+  --separator: rgba(60, 60, 67, 0.29);
+  --separator-opaque: #c6c6c8;
+  --accent: #3a6ea5;
+  --accent-text: #33669e;
+  --on-accent: #ffffff;
+  --accent-soft: #e9eff7;
+  --accent-soft-glass: rgba(233, 239, 247, 0.8);
+  --focus-ring: var(--accent-text);
+  --success: #1d7a33;
+  --warning: #a34900;
+  --danger: #d70015;
+  --glass-fill: rgba(255, 255, 255, 0.72);
+  --glass-fill-thick: rgba(255, 255, 255, 0.86);
+  --glass-lens: rgba(255, 255, 255, 0.78);
+  --glass-stroke: rgba(255, 255, 255, 0.85);
+  --glass-highlight: rgba(255, 255, 255, 0.9);
+  --glass-sheen: rgba(255, 255, 255, 0.16);
+  --scrim: rgba(0, 0, 0, 0.2);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-raised: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-sheet: 0 -4px 40px rgba(0, 0, 0, 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #000000;
+    --bg-grouped: #000000;
+    --bg-window: #1d1d1f;
+    --surface: #1c1c1e;
+    --surface-raised: #2c2c2e;
+    --fill: rgba(120, 120, 128, 0.36);
+    --fill-secondary: rgba(120, 120, 128, 0.32);
+    --fill-tertiary: rgba(118, 118, 128, 0.24);
+    --label: #ffffff;
+    --label-secondary: #98989d;
+    --label-tertiary: #636366;
+    --separator: rgba(84, 84, 88, 0.65);
+    --separator-opaque: #38383a;
+    --accent: #2f6aae;
+    --accent-text: #7faee0;
+    --on-accent: #ffffff;
+    --accent-soft: #1d3149;
+    --accent-soft-glass: rgba(29, 49, 73, 0.8);
+    --success: #30d158;
+    --warning: #ffb340;
+    --danger: #ff6961;
+    --glass-fill: rgba(30, 30, 32, 0.78);
+    --glass-fill-thick: rgba(28, 28, 30, 0.86);
+    --glass-lens: rgba(255, 255, 255, 0.07);
+    --glass-stroke: rgba(255, 255, 255, 0.16);
+    --glass-highlight: rgba(255, 255, 255, 0.22);
+    --glass-sheen: rgba(255, 255, 255, 0.1);
+    --scrim: rgba(0, 0, 0, 0.48);
+    --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.5), 0 1px 3px rgba(0, 0, 0, 0.4);
+    --shadow-raised: 0 2px 8px rgba(0, 0, 0, 0.36);
+    --shadow-sheet: 0 -4px 40px rgba(0, 0, 0, 0.6);
+  }
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --bg-grouped: #000000;
+  --bg-window: #1d1d1f;
+  --surface: #1c1c1e;
+  --surface-raised: #2c2c2e;
+  --fill: rgba(120, 120, 128, 0.36);
+  --fill-secondary: rgba(120, 120, 128, 0.32);
+  --fill-tertiary: rgba(118, 118, 128, 0.24);
+  --label: #ffffff;
+  --label-secondary: #98989d;
+  --label-tertiary: #636366;
+  --separator: rgba(84, 84, 88, 0.65);
+  --separator-opaque: #38383a;
+  --accent: #2f6aae;
+  --accent-text: #7faee0;
+  --on-accent: #ffffff;
+  --accent-soft: #1d3149;
+  --accent-soft-glass: rgba(29, 49, 73, 0.8);
+  --success: #30d158;
+  --warning: #ffb340;
+  --danger: #ff6961;
+  --glass-fill: rgba(30, 30, 32, 0.78);
+  --glass-fill-thick: rgba(28, 28, 30, 0.86);
+  --glass-lens: rgba(255, 255, 255, 0.07);
+  --glass-stroke: rgba(255, 255, 255, 0.16);
+  --glass-highlight: rgba(255, 255, 255, 0.22);
+  --glass-sheen: rgba(255, 255, 255, 0.1);
+  --scrim: rgba(0, 0, 0, 0.48);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.5), 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-raised: 0 2px 8px rgba(0, 0, 0, 0.36);
+  --shadow-sheet: 0 -4px 40px rgba(0, 0, 0, 0.6);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-xs: 6px;
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-xl: 34px;
+  --radius-2xl: 48px;
+  --radius-full: 9999px;
+  --hit-ios: 44px;
+  --hit-mac: 28px;
+  --control-large: 50px;
+  --tab-bar: 62px;
+  --glass-blur: 28px;
+  --font-sans: "Inter Variable", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+  --font-rounded: ui-rounded, "SF Pro Rounded", "Inter Variable", Inter, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+/* Text styles. Sizes scale with the root font size, so browser zoom and text-size settings apply. */
+.lm-large-title { font-family: var(--font-sans); font-size: 2.125rem; line-height: 1.206; font-weight: 700; letter-spacing: -0.022em; }
+.lm-title1 { font-family: var(--font-sans); font-size: 1.75rem; line-height: 1.214; font-weight: 700; letter-spacing: -0.021em; }
+.lm-title2 { font-family: var(--font-sans); font-size: 1.375rem; line-height: 1.273; font-weight: 700; letter-spacing: -0.019em; }
+.lm-title3 { font-family: var(--font-sans); font-size: 1.25rem; line-height: 1.250; font-weight: 600; letter-spacing: -0.017em; }
+.lm-headline { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.294; font-weight: 600; letter-spacing: -0.014em; }
+.lm-body { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.294; font-weight: 400; letter-spacing: -0.011em; }
+.lm-callout { font-family: var(--font-sans); font-size: 1rem; line-height: 1.312; font-weight: 400; letter-spacing: -0.009em; }
+.lm-subheadline { font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.333; font-weight: 400; letter-spacing: -0.006em; }
+.lm-footnote { font-family: var(--font-sans); font-size: 0.8125rem; line-height: 1.385; font-weight: 400; letter-spacing: -0.003em; }
+.lm-caption1 { font-family: var(--font-sans); font-size: 0.75rem; line-height: 1.333; font-weight: 400; letter-spacing: 0; }
+.lm-caption2 { font-family: var(--font-sans); font-size: 0.6875rem; line-height: 1.182; font-weight: 400; letter-spacing: 0.006em; }
+.lm-numeric-display { font-family: var(--font-rounded); font-size: 3rem; line-height: 1.083; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.lm-code { font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.385; font-weight: 400; }

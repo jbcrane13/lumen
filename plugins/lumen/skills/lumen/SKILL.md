@@ -1,6 +1,6 @@
 ---
 name: lumen
-description: Add the Lumen design system (github.com/jbcrane13/lumen, Swift package LumenDesign) to a SwiftUI app for iOS 26+ / macOS 26+ and build UI that follows it. Use when the user says to use, add, adopt, integrate or follow Lumen, points at the jbcrane13/lumen repo, or writes or restyles SwiftUI views in a project that already imports LumenDesign.
+description: Add the Lumen design system (github.com/jbcrane13/lumen) to a SwiftUI app for iOS 26+ / macOS 26+ (Swift package LumenDesign) or a React web app (@jbcrane13/lumen-web), and build UI that follows it. Use when the user says to use, add, adopt, integrate or follow Lumen, points at the jbcrane13/lumen repo, or writes or restyles views in a project that already imports LumenDesign or lumen-web.
 ---
 
 # Lumen for SwiftUI
@@ -163,3 +163,12 @@ When the user asks to move an existing app onto Lumen:
 3. Replace each with the matching token or system component from the tables above. Keep layouts and behaviour the same; this is a restyle, not a redesign. Leave brand assets (logos, illustrations, photos) alone.
 4. Remove custom colour assets and style helpers that Lumen now covers only once nothing references them.
 5. Build every platform, then show the user a summary: files changed, anything you couldn't map to a token, and anything that needs their decision.
+
+## Lumen for web apps
+
+For a web project (React, or plain HTML/CSS) use the package in the repo's `web/` folder instead of the Swift package. Its README (`web/README.md`, or `https://raw.githubusercontent.com/jbcrane13/lumen/main/web/README.md`) has the full API.
+
+1. Install: `npm install @jbcrane13/lumen-web` once published; until then build `web/` (`npm install && npm run build`) and depend on that folder.
+2. Import once at the entry: `@jbcrane13/lumen-web/fonts.css`, then `@jbcrane13/lumen-web/styles.css`. Put `class="lm-app"` on `<body>`.
+3. Use the components (`Button`, `List`/`ListSection`/`ListRow`, `Toggle`, `SegmentedControl`, `SearchField`, `Card`, `StatusLabel`, `Toolbar`, `TabBar`, `SplitView`/`Sidebar`, `Sheet`) or the `lm-` classes in non-React code. Theme with `setTheme("light" | "dark" | "system")`.
+4. The design rules above apply unchanged. Web specifics: colours, spacing and radii only through the CSS variables (`var(--accent-text)`, `var(--space-4)`, `var(--radius-l)`), never literal values; text through the `.lm-<style>` classes; icons from `lucide-react` at stroke width 1.9; `TabBar` on phone widths and `Sidebar` from 768px (both components handle this by default); one `prominent` Button per screen.

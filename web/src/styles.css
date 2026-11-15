@@ -1,0 +1,3 @@
+/* Lumen for the web: tokens, text styles and component styles in one import. */
+@import "./tokens.css";
+@import "./lumen.css";
